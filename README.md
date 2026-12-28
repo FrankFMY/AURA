@@ -4,7 +4,14 @@
 
 AURA is a focused, browser-based Nostr messenger. It implements encrypted one-to-one messages without a central account provider, social feed, wallet, or automatic downgrade to legacy direct messages.
 
-[Open AURA](https://aura.frankfmy.com)
+[Open AURA](https://aura.frankfmy.com) · [Message lifecycle](#what-it-does)
+
+A message can be saved on your device, accepted by a relay and still not have
+reached the other person. AURA keeps those states distinct. If a connection
+drops, the outbox retries the same encrypted events rather than creating a
+second message.
+
+![AURA start screen: create, link or recover a secure profile](assets/messenger.png)
 
 ## What it does
 
@@ -42,7 +49,7 @@ A relay acknowledgement is not presented as recipient delivery.
 
 Requirements:
 
-- [Bun](https://bun.sh/) 1.3.14 (the CI toolchain)
+- [Bun](https://bun.sh/) 1.4.5 (the CI toolchain)
 - Node.js 22.17 or newer for the build toolchain (use a supported LTS release)
 - Chromium installed by Playwright for browser tests
 
