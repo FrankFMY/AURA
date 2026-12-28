@@ -3,12 +3,15 @@ export interface ExpiringSecretLease {
 	cancel(): void;
 }
 
+// browsers return numeric handles; Node can return an object for the same API.
+type TimerHandle = number | ReturnType<typeof setTimeout>;
+
 interface CreateExpiringSecretLeaseOptions {
 	secret: Uint8Array;
 	expiresAt: number;
 	now?: () => number;
-	setTimer?: (callback: () => void, delay: number) => ReturnType<typeof setTimeout>;
-	clearTimer?: (timer: ReturnType<typeof setTimeout>) => void;
+	setTimer?: (callback: () => void, delay: number) => TimerHandle;
+	clearTimer?: (timer: TimerHandle) => void;
 	onExpire: () => void;
 }
 
@@ -51,7 +54,7 @@ export function createExpiringSecretLease(
 	};
 	const setTimer = options.setTimer ?? setTimeout;
 	const clearTimer = options.clearTimer ?? clearTimeout;
-	let timer: ReturnType<typeof setTimeout>;
+	let timer: TimerHandle;
 	try {
 		timer = setTimer(expire, options.expiresAt - now);
 	} catch (error) {
