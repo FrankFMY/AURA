@@ -18,6 +18,7 @@
 		"svelte"
 	],
 	"type": "module",
+	"packageManager": "bun@1.4.5",
 	"engines": {
 		"node": ">=22.17"
 	},
@@ -41,8 +42,8 @@
 	"devDependencies": {
 		"@axe-core/playwright": "^4.12.1",
 		"@playwright/test": "^1.61.1",
-		"@sveltejs/adapter-static": "^4.0.0",
-		"@sveltejs/kit": "^3.1.0",
+		"@sveltejs/adapter-static": "^4.0.2",
+		"@sveltejs/kit": "^3.1.1",
 		"@sveltejs/vite-plugin-svelte": "^7.2.0",
 		"@testing-library/jest-dom": "^6.9.1",
 		"@testing-library/svelte": "^5.4.2",
@@ -54,8 +55,8 @@
 		"svelte": "^5.57.2",
 		"svelte-check": "^4.7.3",
 		"typescript": "^6.0.3",
-		"vite": "^8.3.5",
-		"vitest": "^4.1.12"
+		"vite": "^8.3.7",
+		"vitest": "^5.1.2"
 	},
 	"dependencies": {
 		"@fontsource-variable/manrope": "^5.2.8",
