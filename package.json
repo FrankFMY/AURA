@@ -61,7 +61,7 @@
 	"dependencies": {
 		"@fontsource-variable/manrope": "^5.2.8",
 		"@fontsource-variable/newsreader": "^5.2.10",
-		"@noble/curves": "^2.2.0",
+		"@noble/curves": "^2.5.2",
 		"@noble/hashes": "^2.2.0",
 		"@scure/bip39": "^2.2.0",
 		"dexie": "^4.4.4",
