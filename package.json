@@ -48,7 +48,7 @@
 		"@testing-library/jest-dom": "^6.9.1",
 		"@testing-library/svelte": "^5.4.2",
 		"@types/node": "^22.19.19",
-		"fake-indexeddb": "^6.2.5",
+		"fake-indexeddb": "^6.2.9",
 		"jsdom": "^29.1.1",
 		"prettier": "^3.9.5",
 		"prettier-plugin-svelte": "^4.1.1",
